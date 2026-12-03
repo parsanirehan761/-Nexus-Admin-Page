@@ -39,3 +39,21 @@ npm run preview
 ## Build and deployment
 
 Run `npm run build`; the static production bundle is generated in `dist/`. Deploy that folder to any static hosting provider configured to serve the SPA entry point (`index.html`) for application routes.
+
+
+
+
+ # add some iamge for how it look this porject interfaces 
+1. Overview
+   <img width="1905" height="911" alt="Screenshot 2026-12-03 133945" src="https://github.com/user-attachments/assets/c81b6cd6-6e0a-4441-9a14-40ec6cffe673" />
+2. Analytics
+   <img width="1906" height="892" alt="Screenshot 2026-12-03 134005" src="https://github.com/user-attachments/assets/d3c0f94a-eeb3-4085-9e15-2b22ab178e0b" />
+3. Users
+   <img width="1905" height="915" alt="Screenshot 2026-12-03 134023" src="https://github.com/user-attachments/assets/a185600e-e422-4a13-b42d-b967480cab7f" />
+4. Products
+   <img width="1901" height="901" alt="Screenshot 2026-12-03 134041" src="https://github.com/user-attachments/assets/080f5f93-d4ea-4b07-9b5f-4f1cb66def6a" />
+5. Orders
+   <img width="1905" height="895" alt="Screenshot 2026-12-03 134050" src="https://github.com/user-attachments/assets/7fa0037c-d5cd-4809-825a-b8f13634214a" />
+
+this all about is look this project output 
+but open project abter open terminal and type it " npm -i "  
