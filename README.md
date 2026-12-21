@@ -57,3 +57,5 @@ Run `npm run build`; the static production bundle is generated in `dist/`. Deplo
 
 this all about is look this project output 
 but open project abter open terminal and type it " npm -i "  
+
+for best are indeveloping for future
